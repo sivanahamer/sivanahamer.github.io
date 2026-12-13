@@ -1,12 +1,14 @@
+# Set show_abbreviation: false to display the venue name without its acronym in parentheses.
 - venue: ICSE
   name: International Conference on Software Engineering
   type: conference
 - venue: ICSE-DS
   name: International Conference on Software Engineering - Doctoral Symposium
   type: symposium
-- venue: FSE
-  name: Foundations of Software Engineering
-  type: conference
+- venue: FSE-KEYNOTE
+  name: Foundations of Software Engineering - Keynote
+  type: keynote
+  show_abbreviation: false
 - venue: TSE
   name: Transactions on Software Engineering
   type: journal
@@ -37,3 +39,4 @@
 - venue: arXiv
   name: arXiv
   type: report
+  show_abbreviation: false
