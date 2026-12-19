@@ -1,6 +1,6 @@
 # Add entries at the top. Supported Markdown: **bold**, *italic*, links, and `code`.
-# - date: "2026-12-18"
-#   text: "Our paper, *42 Million Attestations Later: Why Leveraging Evidence from in-toto Is Harder Than You Think*, has been accepted for publication at the 2027 IEEE/ACM International Conference on Software Engineering Research Track."
+- date: "2026-12-19"
+  text: "Our paper, *42 Million Attestations Later: Why Leveraging Evidence from in-toto Is Harder Than You Think*, has been accepted for publication at the 2027 IEEE/ACM International Conference on Software Engineering Research Track."
 - date: "2026-11-23"
   text: "I appeared in the Open Source Security podcast [to discuss about software attestations](https://opensourcesecurity.io/2026/2026-11-sivana-attestations/)."
 - date: "2026-11-10"
