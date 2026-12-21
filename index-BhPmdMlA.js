@@ -1213,7 +1213,7 @@ Her work has been published in top software engineering venues and has drawn int
 -->
 
 My research solves foundational software problems faced in practice, through *systematic, evidence-based methods from empirical software engineering and systems security*.
-Most of my work focuses on software measures, as without, practitioners struggle to agree on what works and how to improve development. 
+Most of my work focuses on software measures, because without reliable measures, practitioners struggle to agree on what works and how to improve development. 
 My current research is focused on software supply chain security, although I have also worked on artificial intelligence security and software engineering education.
 
 ## Software Supply Chain Security
@@ -1224,13 +1224,13 @@ I focus on researching the state of software supply chain security, given that p
 
 <!-- AREA: Software Supply Chain Security -->
 
-##  Artifical Intelligence Software Security
+##  Artifical Intelligence in Software Security
 
 Artificial intelligence is ingrained across the software development lifecycle, leading to security implications for the software produced.
 I focus on measuring how software development security has transformed with artificial intelligence.
-I expect to work more on this area in the future, focusing on solving the hard problems that have emerged for software practice with a focus on measurement.
+I expect to work more on this area in the future, focusing on solving the hard problems that have emerged for software practice using measurement.
 
-<!-- AREA: Artifical Intelligence Software Security -->
+<!-- AREA: Artifical Intelligence in Software Security -->
 
 
 ##  Software Engineering Education

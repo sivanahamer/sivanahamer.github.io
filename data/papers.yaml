@@ -218,7 +218,7 @@ papers:
     year: 2024
     month: 5
     topic_selected: true
-    topics: [Artifical Intelligence Software Security]
+    topics: [Artifical Intelligence in Software Security]
     keywords: [software engineering security, empirical study, large language models, software supply chain, code generation]
     links:
       doi: "https://ieeexplore.ieee.org/abstract/document/10579524"
