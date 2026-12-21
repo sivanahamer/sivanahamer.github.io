@@ -218,7 +218,7 @@ papers:
     year: 2024
     month: 5
     topic_selected: true
-    topics: [Artifical Intelligence Security]
+    topics: [Artifical Intelligence Software Security]
     keywords: [software engineering security, empirical study, large language models, software supply chain, code generation]
     links:
       doi: "https://ieeexplore.ieee.org/abstract/document/10579524"
@@ -368,7 +368,7 @@ papers:
 
   - id: 2021HamerUsing
     title: "Using git metrics to measure students' and teams' code contributions in software development projects"
-    authors: [SH, CQL, AM, MJ]
+    authors: [SH, CQL, AM-UCR, MJ]
     venue: CLEIj
     year: 2021
     month: 8
@@ -397,7 +397,7 @@ papers:
 
   - id: 2021HamerMeasuring
     title: "Measuring students' source code quality in software development projects through commit-impact analysis"
-    authors: [SH, CQL, AM, MJ]
+    authors: [SH, CQL, AM-UCR, MJ]
     venue: ICITS
     year: 2021
     month: 2
