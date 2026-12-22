@@ -218,7 +218,7 @@ papers:
     year: 2024
     month: 5
     topic_selected: true
-    topics: [Artifical Intelligence in Software Security]
+    topics: [Artificial Intelligence in Software Security]
     keywords: [software engineering security, empirical study, large language models, software supply chain, code generation]
     links:
       doi: "https://ieeexplore.ieee.org/abstract/document/10579524"
@@ -345,7 +345,7 @@ papers:
     topics: [Software Engineering Education]
     keywords: [software engineering education, traceability, link recovery, information retrieval, machine learning, mining software repositories]
     links:
-      doi: "https://www.kerwa.ucr.ac.cr/handle/10669/89717"
+      pdf: "https://repositorio.ucr.ac.cr/server/api/core/bitstreams/91106c57-d623-4e5e-9694-6b73c5d57bb0/content"
       slides: "/files/slides/2021HamerAutomatically.pdf"
       video: "https://www.youtube.com/live/gQ_MP0b0UIM?feature=share&t=1508"
     abstract: >-

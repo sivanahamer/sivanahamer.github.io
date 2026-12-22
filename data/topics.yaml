@@ -2,5 +2,5 @@
 # Use exactly the same spelling as the `topics:` in papers.yaml.
 # Topics not listed here appear after these (A-Z); untagged papers go under "Other" at the end.
 - Software Supply Chain Security
-- Artifical Intelligence in Software Security
+- Artificial Intelligence in Software Security
 - Software Engineering Education
