@@ -55,6 +55,7 @@ papers:
       pdf: "/files/papers/hamer-icse2026.pdf"
       slides: "/files/slides/2026HamerClosing.pdf"
       supplemental: "https://zenodo.org/records/17546880"
+      data: "https://github.com/s3c2/ctifecta"
     abstract: >-
       Software supply chain frameworks, such as the US NIST Secure Software Development Framework (SSDF),
       detail what tasks software development organizations are recommended or mandated to adopt to reduce
